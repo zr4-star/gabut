@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>sia namo?</title>
+  <style type="text/css" media="all">
+  body{
+    font-family: Georgia;
+    background: #e2e2e2;
+    margin: 0;
+  }
+    footer{
+  background:#111;
+  color:#bbb;
+  text-align:center;
+  padding:15px;
+  font-size:14px;
+  border-top:1px solid #333;
+  width:100%;
+}
+
+footer p{
+  margin:0;
+  letter-spacing:1px;
+}
+.card{
+  flex: 1;
+  border: 2px solid #444;
+  padding: 15px;
+  margin-top: 20px;
+  background: #efefef;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px #333;
+  margin-bottom: 110%;: ;
+}
+h1{
+  text-align: center;
+  font-size: 35px;
+}
+.inp{
+  margin: 12px;
+  padding: 12px;
+  width: 90%;
+  border-radius: 10px;
+  outline: none;
+}
+.inp:focus{
+  border: 2px solid #1e2a78;
+  box-shadow: 0 0 17px #1e2a78;
+}
+.btn{
+  margin: auto;
+  padding: 10px;
+  border: none;
+  background: #0f1b3d;
+  width: 30%;
+  color: #efefef;
+  font-size: 18px;
+  border-radius: 11px;
+  display: flex;
+  justify-content: center;
+  transition: 0.1s;
+}
+.btn:active{
+  transform: scale(0.95);
+  background: #1e2a78;
+}
+.card1{
+  flex: 1;
+  border: none;
+  padding: 1px;
+  margin-top: 20px;
+  background: #efefef;
+  border-radius: 12px;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>masuak an namo sanak!</h1>
+  </header>
+  <main class="card">
+    <label class="label"for="namo">nama: </label><br />
+    <input 
+    type="text" 
+    name="nama" 
+    id="namo" 
+    placeholder="masuak an namo sanak"
+    required
+    class="inp"/><br />
+    <button onclick="kirim()" class="btn">kirim</button>
+     <div class="card1">
+       <h1>pesan:</h1>
+       <p id="pesan"><b></b></p>
+     </div>
+  </main>
+  <footer>
+    <p>© jaa | frontendDev</p>
+  </footer>
+  <script type="text/javascript" charset="utf-8">
+    function kirim(){
+      let nama = document.getElementById('namo').value
+      let isi = document.getElementById('pesan')
+      if(nama == ''){
+        alert('masuak an lah namo takuak!')
+      }else if(nama == 'farel'){
+        
+        isi.innerText = 'nama: farel ananda puta\numur:18tahun\nhobi:ngocok'
+      }else if(nama == 'raffel'){
+        isi.innerText = 'nama:raffel\numur:17tahun\nhoby:mandepo'
+      }else{
+        isi.innerText = 'ndk kenal sabuik ka bang izra namo,umua jo hoby situ lu!'
+      }
+    }
+  </script>
+</body>
+</html>
