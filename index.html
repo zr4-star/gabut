@@ -101,7 +101,7 @@ h1{
   </footer>
   <script type="text/javascript" charset="utf-8">
     function kirim(){
-      let nama = document.getElementById('namo').value
+      let nama = document.getElementById('namo').value.trim().toLowerCase()
       let isi = document.getElementById('pesan')
       if(nama == ''){
         alert('masuak an lah namo takuak!')
